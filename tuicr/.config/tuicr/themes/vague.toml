@@ -1,0 +1,51 @@
+# Vague for tuicr
+panel_bg = "#141415"
+bg_highlight = "#252530"
+fg_primary = "#cdcdcd"
+fg_secondary = "#878787"
+fg_dim = "#606079"
+
+diff_add = "#99b782"
+diff_add_bg = "#1e241d"
+diff_del = "#e08398"
+diff_del_bg = "#261a1e"
+diff_context = "#cdcdcd"
+diff_hunk_header = "#aeaed1"
+expanded_context_fg = "#606079"
+
+syntax_add_bg = "#1e241d"
+syntax_del_bg = "#261a1e"
+syntax_theme = "vague.tmTheme"
+
+file_added = "#7fa563"
+file_modified = "#f3be7c"
+file_deleted = "#d8647e"
+file_renamed = "#bb9dbd"
+
+reviewed = "#7fa563"
+pending = "#f3be7c"
+
+comment_note = "#6e94b2"
+comment_suggestion = "#aeaed1"
+comment_issue = "#d8647e"
+comment_praise = "#7fa563"
+
+border_focused = "#7e98e8"
+border_unfocused = "#606079"
+status_bar_bg = "#1c1c24"
+cursor_color = "#cdcdcd"
+cursor_line_bg = "#343747"
+branch_name = "#bb9dbd"
+help_indicator = "#606079"
+
+message_info_fg = "#141415"
+message_info_bg = "#6e94b2"
+message_warning_fg = "#141415"
+message_warning_bg = "#f3be7c"
+message_error_fg = "#141415"
+message_error_bg = "#d8647e"
+update_badge_fg = "#141415"
+update_badge_bg = "#7e98e8"
+
+mode_fg = "#141415"
+mode_bg = "#7e98e8"
