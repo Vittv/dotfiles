@@ -142,21 +142,21 @@ hl.animation({
 })
 hl.animation({
   leaf    = "workspaces",
-  enabled = true,
+  enabled = false,
   speed   = 2.00,
   bezier  = "easeOutQuint",
   style   = "slidefadevert 75%",
 })
 hl.animation({
   leaf    = "workspacesIn",
-  enabled = true,
+  enabled = false,
   speed   = 2.00,
   bezier  = "easeOutQuint",
   style   = "slidefadevert 75%",
 })
 hl.animation({
   leaf    = "workspacesOut",
-  enabled = true,
+  enabled = false,
   speed   = 2.00,
   bezier  = "easeOutQuint",
   style   = "slidefadevert 75%",

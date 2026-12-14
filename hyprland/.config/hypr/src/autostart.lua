@@ -31,7 +31,7 @@ hl.on("hyprland.start", function()
   set_xwayland_primary()
 
   hl.timer(function()
-    hl.exec("nvibrant 307 307")
+    hl.exec_cmd("nvibrant 307 307")
   end, {
     type = "oneshot",
     timeout = 3000,
