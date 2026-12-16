@@ -1,7 +1,7 @@
-config_version = 14
+config_version = 20
 
 [bar.default]
-center = [ "media", "wallpaper", "clock", "weather" ]
+center = [ "media", "wallpaper", "clock" ]
 end = [
     "tray",
     "notifications",
@@ -16,15 +16,12 @@ end = [
 ]
 margin_ends = 0
 radius = 0
-radius_bottom_left = 6
-radius_bottom_right = 6
+radius_bottom_left = 0
+radius_bottom_right = 0
 start = [ "launcher", "input_volume", "workspaces" ]
-thickness = 26
+thickness = 24
 
 [calendar]
-
-[control_center.calendar]
-show_events_card = false
 
 [dock]
 layer = "overlay"
@@ -55,7 +52,7 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@HDMI-A-1" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -82,7 +79,7 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@HDMI-A-1" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -108,43 +105,50 @@ enabled = false
 font_family = "SF Pro Display"
 
     [shell.launcher]
-    categories = false
     compact = true
+    layout = "simple"
 
 [theme]
 builtin = "Ayu"
-community_palette = "Zenbones"
+community_palette = "ADW-green"
 custom_palette = "Vague"
 mode = "dark"
-source = "custom"
 
 [wallpaper.default]
-path = "/home/vitt/Pictures/pictures/pics/wallpapers/thumb-1920-787745.png"
+path = "/home/vitt/Pictures/pictures/pics/wallpapers/Wuthering Waves/wallhaven-ly32zp_1920x1080.png"
 
 [wallpaper.last]
-path = "/home/vitt/Pictures/pictures/pics/wallpapers/thumb-1920-787745.png"
+path = "/home/vitt/Pictures/pictures/pics/wallpapers/Wuthering Waves/wallhaven-ly32zp_1920x1080.png"
 
 [wallpaper.monitors.DP-1]
-path = "/home/vitt/Pictures/pictures/pics/wallpapers/thumb-1920-787745.png"
+path = "/home/vitt/Pictures/pictures/pics/wallpapers/Wuthering Waves/wallhaven-ly32zp_1920x1080.png"
 
 [wallpaper.monitors.HDMI-A-1]
-path = "/home/vitt/Pictures/pictures/pics/wallpapers/thumb-1920-787745.png"
+path = "/home/vitt/Pictures/pictures/pics/wallpapers/Wuthering Waves/wallhaven-ly32zp_1920x1080.png"
 
 [widget.clock]
 anchor = true
+font_family = "Noto Sans"
+font_weight = 500
 format = "{:%d • %I:%M %p}"
 
 [widget.input_volume]
 show_label = false
 
 [widget.launcher]
-glyph = "brand-apple-filled"
+glyph = "zoom"
 
 [widget.media]
+hide_when_no_media = true
 title_scroll = "always"
 
 [widget.network]
 show_label = false
+
+[widget.tray]
+drawer = true
+peek = true
+peek_delay_ms = 200
 
 [widget.volume]
 show_label = false
@@ -153,4 +157,7 @@ show_label = false
 show_condition = false
 
 [widget.workspaces]
-occupied_color = "tertiary"
+empty_color = "on_tertiary_container"
+font_family = "Fira Code"
+occupied_color = "secondary"
+style = "minimal"

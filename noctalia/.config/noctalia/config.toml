@@ -30,6 +30,10 @@ reserve_space = false
 
 [location]
 address = "RJ, Brazil"
+auto_locate = false
+custom_schedule = true
+sunrise = "07:00"
+sunset = "18:00"
 
 [lockscreen_widgets]
 enabled = false
