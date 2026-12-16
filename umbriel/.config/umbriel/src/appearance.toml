@@ -16,7 +16,7 @@ corner_radius = 4
 
 [appearance.blur]
 enabled = true
-passes = 2
+passes = 1
 radius = 2
 noise = 0.0
 brightness = 1.0

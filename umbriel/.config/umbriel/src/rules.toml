@@ -25,20 +25,3 @@ default_workspace = "4"
 match.app_id = "^steam$"
 match.title = "^Friends List$"
 default_workspace = "4"
-
-# layer rules
-[[layer_rule]]
-match.namespace = "^waybar$"
-blur = true
-blur_ignore_alpha = 0.2
-
-[[layer_rule]]
-match.namespace = "^(rofi|swaync-control-center|swaync-notification-window)$"
-blur = true
-blur_ignore_alpha = 0.4
-blur_popups = true
-
-# overlay layers blur live content behind them, not just the wallpaper
-[[layer_rule]]
-match.namespace = "^(rofi|swaync-control-center|swaync-notification-window)$"
-blur_optimized = false

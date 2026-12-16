@@ -83,7 +83,14 @@
 "XF86AudioMicMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", allow_when_locked = true, repeat = false }
 "XF86MonBrightnessUp" = { action = "spawn brightnessctl -e4 -n2 set 5%+", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn brightnessctl -e4 -n2 set 5%-", allow_when_locked = true }
-"XF86AudioNext" = { action = "spawn playerctl next", allow_when_locked = true }
-"XF86AudioPause" = { action = "spawn playerctl play-pause", allow_when_locked = true, repeat = false }
-"XF86AudioPlay" = { action = "spawn playerctl play-pause", allow_when_locked = true, repeat = false }
-"XF86AudioPrev" = { action = "spawn playerctl previous", allow_when_locked = true }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPause" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+
+# media (regular keyboard)
+"Pause" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"Mod+Page_Up" = { action = "spawn noctalia msg media next", allow_when_locked = true, repeat = false }
+"Mod+Page_Down" = { action = "spawn noctalia msg media previous", allow_when_locked = true, repeat = false }
+"Mod+Shift+Up" = { action = "spawn noctalia msg media volume-up", allow_when_locked = true }
+"Mod+Shift+Down" = { action = "spawn noctalia msg media volume-down", allow_when_locked = true }

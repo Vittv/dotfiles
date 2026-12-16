@@ -13,6 +13,7 @@ autostart = [
   "gnome-keyring-daemon --start --components=secrets",
   "wl-paste --type text --watch cliphist store",
   "wl-paste --type image --watch cliphist store",
+  "nvibrant 307 307"
 ]
 xwayland = true
 # keep X11 apps on the 144Hz monitor as primary
