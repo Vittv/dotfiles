@@ -159,7 +159,13 @@ init() {
     # system information
     case "$(uname -s)" in
     Linux*)
-        readonly wm="$(xprop -id $(xprop -root -notype | awk '$1=="_NET_SUPPORTING_WM_CHECK:"{print $5}') -notype -f _NET_WM_NAME 8t | grep -m 1 "WM_NAME" | cut -f2 -d \")"
+        # under a wayland compositor X11 reports xwayland-satellite as the WM,
+        # so prefer the session's own name when it is set
+        wm_name="${XDG_CURRENT_DESKTOP%%:*}"
+        if [[ -z "$wm_name" ]]; then
+            wm_name="$(xprop -id $(xprop -root -notype | awk '$1=="_NET_SUPPORTING_WM_CHECK:"{print $5}') -notype -f _NET_WM_NAME 8t | grep -m 1 "WM_NAME" | cut -f2 -d \")"
+        fi
+        readonly wm="$wm_name"
         readonly kern="$(uname -r | cut -f1 -d '-')"
         readonly shell=$(basename $SHELL)
         readonly res="$(xdpyinfo | grep 'dimensions' | grep -oE '[0-9]+x[0-9]+' | head -n 1)"
