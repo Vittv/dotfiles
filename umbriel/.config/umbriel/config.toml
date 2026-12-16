@@ -1,0 +1,16 @@
+# ╔══════════════════════════════════╗
+# ║              𝕌𝕞𝕓𝕣𝕚𝕖𝕝             ║
+# ╚══════════════════════════════════╝
+
+[include]
+files = [
+  "src/monitors.toml",
+  "src/input.toml",
+  "src/appearance.toml",
+  "src/autostart.toml",
+  "src/rules.toml",
+  "src/binds.toml",
+]
+
+[include.optional]
+files = []

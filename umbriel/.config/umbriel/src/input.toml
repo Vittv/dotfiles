@@ -1,0 +1,16 @@
+# ╔══════════════════════════════════╗
+# ║               𝕀𝕟𝕡𝕦𝕥              ║
+# ╚══════════════════════════════════╝
+
+[input.keyboard]
+layout = "br"
+variant = "abnt2"
+repeat_rate = 50
+repeat_delay = 250
+numlock_toggle = true
+
+[input.touchpad]
+natural_scroll = false
+
+[input.focus]
+follows_mouse = "off"

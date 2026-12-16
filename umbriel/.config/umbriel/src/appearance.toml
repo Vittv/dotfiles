@@ -1,0 +1,55 @@
+# ╔══════════════════════════════════╗
+# ║            𝔸𝕡𝕡𝕖𝕒𝕣𝕒𝕟𝕔𝕖            ║
+# ╚══════════════════════════════════╝
+
+[layout]
+mode = "scrolling"
+gap = 8
+extent_presets = [0.333, 0.5, 0.667]
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+
+[appearance]
+border_width = 2
+corner_radius = 4
+
+[appearance.blur]
+enabled = true
+passes = 2
+radius = 2
+noise = 0.0
+brightness = 1.0
+contrast = 1.0
+saturation = 1.2
+
+[appearance.shadow]
+enabled = true
+
+[colors.border]
+focused = "#CDCDCDFF"
+unfocused = "#999999AA"
+
+[animation]
+enabled = true
+duration_ms = 150
+# curve = "easeout"
+#
+# [animation.windows_in]
+# duration_ms = 150
+# curve = "easeout"
+#
+# [animation.windows_out]
+# duration_ms = 120
+# curve = "easeout"
+#
+# [animation.windows_move]
+# duration_ms = 150
+# curve = "easeout"
+#
+# [animation.windows_resize]
+# duration_ms = 150
+# curve = "easeout"
+#
+[animation.workspaces]
+enabled = false

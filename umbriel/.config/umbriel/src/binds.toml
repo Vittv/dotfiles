@@ -1,0 +1,89 @@
+# ╔══════════════════════════════════╗
+# ║             𝕂𝕖𝕪𝕓𝕚𝕟𝕕𝕤             ║
+# ╚══════════════════════════════════╝
+
+[keybinds]
+# apps
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+W" = { action = "window-close", repeat = false }
+"Mod+E" = { action = "spawn kitty yazi", repeat = false }
+"Mod+A" = { action = "spawn zen-browser", repeat = false }
+"Mod+V" = { action = "window-toggle-floating", repeat = false }
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Space" = { action = "spawn ~/.local/bin/dev.sh", repeat = false }
+"Mod+R" = { action = "spawn pkill waybar && sleep 0.1 && waybar & disown", repeat = false }
+"Mod+N" = { action = "spawn ~/.local/bin/wallswitch", repeat = false }
+"Alt+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"F24" = { action = "spawn pactl set-source-mute @DEFAULT_SOURCE@ toggle && pkill -RTMIN+8 waybar", repeat = false }
+
+# screenshots
+"Print" = { action = "spawn noctalia msg screenshot-region --directory ~/Pictures/pictures/Screenshots", repeat = false }
+"Shift+Print" = { action = "spawn noctalia msg screenshot-fullscreen --directory ~/Pictures/pictures/Screenshots", repeat = false }
+
+# power / misc
+"Mod+Shift+P" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+
+# overview
+"Mod+Tab" = "overview-toggle"
+"Mod+Shift+C" = { action = "spawn bash -c 'COLOR=$(hyprpicker -a) && notify-send \"Hyprpicker\" \"<b>$COLOR</b> copied to clipboard\"'", repeat = false }
+
+# focus (cross monitor at edge, like hyprland movefocus)
+"Mod+H" = "window-focus-or-output-left"
+"Mod+J" = "window-focus-or-output-down"
+"Mod+K" = "window-focus-or-output-up"
+"Mod+L" = "window-focus-or-output-right"
+
+# move windows (cross monitor at edge)
+"Mod+Shift+H" = "window-move-or-output-left"
+"Mod+Shift+J" = "window-move-or-output-down"
+"Mod+Shift+K" = "window-move-or-output-up"
+"Mod+Shift+L" = "window-move-or-output-right"
+
+# resize
+"Mod+Ctrl+H" = "window-modify-width-left -0.02"
+"Mod+Ctrl+J" = "window-modify-height-down 0.02"
+"Mod+Ctrl+K" = "window-modify-height-up -0.02"
+"Mod+Ctrl+L" = "window-modify-width-right 0.02"
+
+# workspaces
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+6" = "workspace-switch 6"
+
+# move to workspace
+"Mod+Shift+1" = "window-move-to-workspace 1"
+"Mod+Shift+2" = "window-move-to-workspace 2"
+"Mod+Shift+3" = "window-move-to-workspace 3"
+"Mod+Shift+4" = "window-move-to-workspace 4"
+"Mod+Shift+5" = "window-move-to-workspace 5"
+"Mod+Shift+6" = "window-move-to-workspace 6"
+
+# layout helpers
+"Mod+Period" = "window-swap-right"
+"Mod+Comma" = "window-swap-left"
+"Mod+Shift+Comma" = "window-set-primary-extent 0.5"
+"Mod+Shift+Period" = "window-set-primary-extent 1.0"
+
+# scratchpad (hyprland special workspace equivalent)
+"Mod+S" = "scratchpad-toggle"
+"Mod+Shift+S" = "window-move-to-scratchpad"
+
+# scroll through workspaces
+"Mod+WheelDown" = "workspace-next"
+"Mod+WheelUp" = "workspace-previous"
+
+# volume / brightness / media
+"XF86AudioRaiseVolume" = { action = "spawn wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp" = { action = "spawn brightnessctl -e4 -n2 set 5%+", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn brightnessctl -e4 -n2 set 5%-", allow_when_locked = true }
+"XF86AudioNext" = { action = "spawn playerctl next", allow_when_locked = true }
+"XF86AudioPause" = { action = "spawn playerctl play-pause", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn playerctl play-pause", allow_when_locked = true, repeat = false }
+"XF86AudioPrev" = { action = "spawn playerctl previous", allow_when_locked = true }
