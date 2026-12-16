@@ -1,0 +1,15 @@
+version = 1
+
+[naming]
+[picker]
+show_icons = true
+herdr_theme_inherit = true
+replace_worktree_icon = true
+show_last_workspace = true
+show_last_workspace_path = true
+prompt = ' '
+placeholder = 'Search...'
+workspace_sort = 'workspace'
+
+[workspace_defaults]
+preview = 'eza -1 -a --git --icons=always --color=always {}'

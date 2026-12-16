@@ -1,0 +1,50 @@
+onboarding = false
+[keys]
+prefix = "ctrl+space"
+
+reload_config = "prefix+r"
+focus_pane_left = "prefix+h"
+focus_pane_down = "prefix+j"
+focus_pane_up = "prefix+k"
+focus_pane_right = "prefix+l"
+close_pane = "prefix+x"
+split_vertical = "prefix+percent"
+split_horizontal = 'prefix+"'
+
+[theme]
+name = "catppuccin"
+
+auto_switch = false
+[theme.custom]
+panel_bg = "#1c1c24"
+surface0 = "#141415"
+surface1 = "#252530"
+surface_dim = "#252530"
+overlay0 = "#606079"
+overlay1 = "#878787"
+text = "#cdcdcd"
+subtext0 = "#606079"
+accent = "#7e98e8"
+mauve = "#bb9dbd"
+green = "#7fa563"
+yellow = "#f3be7c"
+red = "#d8647e"
+blue = "#6e94b2"
+teal = "#9bb4bc"
+peach = "#c48282"
+
+[ui]
+mouse_capture = true
+confirm_close = false
+
+[ui.sound]
+enabled = false
+
+[[keys.command]]
+key = "prefix+t"
+type = "plugin_action"
+command = "fullerzz.sesh.open-picker"
+description = "sesh workspace picker"
+
+[experimental]
+kitty_graphics = true
