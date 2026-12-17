@@ -4,6 +4,10 @@
 
 # window rules
 [[window_rule]]
+match.is_alone = true
+default_maximize = true
+
+[[window_rule]]
 blur = true
 
 [[window_rule]]

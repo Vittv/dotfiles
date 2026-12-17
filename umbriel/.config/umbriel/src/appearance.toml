@@ -5,7 +5,7 @@
 [layout]
 mode = "scrolling"
 gap = 8
-extent_presets = [0.333, 0.5, 0.667]
+extent_presets = [0.5, 1.0]
 
 [layout.scrolling]
 default_extent_fraction = 0.5
@@ -52,4 +52,7 @@ duration_ms = 150
 # curve = "easeout"
 #
 [animation.workspaces]
-enabled = false
+enabled = true
+style = "slide"
+duration_ms = 140
+curve = "easeout"
