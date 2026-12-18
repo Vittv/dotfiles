@@ -33,9 +33,10 @@ xset -dpms
 sleep 1
 
 # set polybar after xrandr
-~/.config/polybar/src/launch.sh &
+# ~/.config/polybar/src/launch.sh &
 
 # start dwm
 pkill -f "xsetroot -name"
 ~/build/dwm/scripts/xsetloop &
+~/build/dwm/scripts/micwatch &
 exec dbus-run-session dwm
