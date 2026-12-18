@@ -7,6 +7,7 @@
 
 window#waybar {
   background-color: @base;
+  min-height: 30px;
 }
 
 .modules-left,
@@ -15,8 +16,7 @@ window#waybar {
 }
 
 #workspaces {
-  margin: 0px 0px;
-  margin-right: 4px;
+  margin: 0 6px;
   padding: 0 0px;
 }
 
@@ -48,12 +48,20 @@ window#waybar {
   color: @maroon;
 }
 
+#layout {
+  font-family: "FiraCode Nerd Font Propo";
+  font-weight: 600;
+  font-size: 14px;
+  color: @text;
+  margin-right: 4px;
+}
+
 #custom-microphone {
   font-family: "Phosphor-Bold";
   /* font-weight: 700; */
   font-size: 14px;
   color: @text;
-  margin: 0 4px;
+  margin: 0 6px;
 }
 
 #custom-microphone.muted {
@@ -65,7 +73,7 @@ window#waybar {
 #custom-devserver {
   font-family: "SF Compact Display";
   font-weight: 600;
-  margin: 0 10px;
+  margin: 0 0px;
   color: @text;
 }
 

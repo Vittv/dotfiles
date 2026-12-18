@@ -7,12 +7,12 @@ local Colors = require("schemes.vague.colors")
 -- general
 hl.config({
   general = {
-    gaps_in          = 2,
-    gaps_out         = 4,
+    gaps_in          = 4,
+    gaps_out         = 8,
     border_size      = 2,
     resize_on_border = false,
     allow_tearing    = false,
-    layout           = "dwindle",
+    layout           = "scrolling",
     col = {
       active_border   = Colors.text,
       inactive_border = "rgba(999999aa)",

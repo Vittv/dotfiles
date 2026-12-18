@@ -3,7 +3,7 @@
   "position": "top",
   "spacing": 0,
     "reload_style_on_change": true,
-    "modules-left": ["hyprland/workspaces", "custom/microphone", "group/dev-tools"],
+    "modules-left": ["custom/microphone", "umbriel/workspaces", "group/dev-tools"],
     "modules-center": ["clock"],
     "modules-right": ["group/media", "tray", "custom/mudfish", "bluetooth", "network", "pulseaudio", "custom/power"],
 
@@ -29,6 +29,12 @@
         "HDMI-A-1": [5, 6]
         // "*": [1, 2, 3, 4, 5, 6]
       }
+    },
+
+    "umbriel/workspaces": {
+      "format": "{name}",
+      // "on-click": "activate",
+      "cursor": true
     },
 
     "group/dev-tools": {
