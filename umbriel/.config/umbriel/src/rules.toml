@@ -11,10 +11,6 @@ default_maximize = true
 blur = true
 
 [[window_rule]]
-match.app_id = "^ffxiv_dx11\\.exe$"
-background_render = true
-
-[[window_rule]]
 match.app_id = "^steam_app_1151340$"
 default_floating = true
 default_floating_size_px = { width = 1920, height = 1080 }
