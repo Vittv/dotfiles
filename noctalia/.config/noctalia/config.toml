@@ -108,6 +108,7 @@ enabled = false
 
 [shell]
 font_family = "SF Pro Display"
+polkit_agent = true
 
     [shell.launcher]
     categories = false

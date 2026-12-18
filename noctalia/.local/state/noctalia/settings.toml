@@ -1,8 +1,10 @@
 config_version = 20
 
 [bar.default]
-center = [ "media", "wallpaper", "clock" ]
+center = [ "media", "wallpaper", "clock", "cat" ]
 end = [
+    "bar",
+    "indicator",
     "tray",
     "notifications",
     "clipboard",
@@ -20,6 +22,9 @@ radius_bottom_left = 0
 radius_bottom_right = 0
 start = [ "launcher", "input_volume", "workspaces" ]
 thickness = 24
+
+[brightness]
+enable_scheduled_brightness = true
 
 [calendar]
 
@@ -101,8 +106,12 @@ temperature_night = 5000
 [osd]
 enabled = false
 
+[plugins]
+enabled = [ "noctalia/lyrics", "dotnetrob/cat", "hy4ri/herdr" ]
+
 [shell]
 font_family = "SF Pro Display"
+polkit_agent = true
 
     [shell.launcher]
     compact = true
@@ -113,6 +122,9 @@ builtin = "Ayu"
 community_palette = "ADW-green"
 custom_palette = "Vague"
 mode = "dark"
+
+    [theme.templates]
+    builtin_ids = [ "luciole" ]
 
 [wallpaper.default]
 path = "/home/vitt/Pictures/pictures/pics/wallpapers/Wuthering Waves/wallhaven-ly32zp_1920x1080.png"
@@ -126,11 +138,27 @@ path = "/home/vitt/Pictures/pictures/pics/wallpapers/Wuthering Waves/wallhaven-l
 [wallpaper.monitors.HDMI-A-1]
 path = "/home/vitt/Pictures/pictures/pics/wallpapers/Wuthering Waves/wallhaven-ly32zp_1920x1080.png"
 
+[widget.bar]
+color_done = "secondary"
+color_working = "#F4BE7C"
+show_glyph = false
+type = "hy4ri/herdr:bar"
+
+[widget.cat]
+cat_color = "primary"
+cat_color_mode = "custom"
+cat_size = 30
+type = "dotnetrob/cat:cat"
+
 [widget.clock]
 anchor = true
 font_family = "Noto Sans"
 font_weight = 500
 format = "{:%d • %I:%M %p}"
+
+[widget.indicator]
+show_when_idle = false
+type = "fel/agent-glow:indicator"
 
 [widget.input_volume]
 show_label = false
@@ -139,6 +167,7 @@ show_label = false
 glyph = "zoom"
 
 [widget.media]
+artist_first = true
 hide_when_no_media = true
 title_scroll = "always"
 
