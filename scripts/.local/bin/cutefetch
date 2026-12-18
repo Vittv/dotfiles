@@ -168,7 +168,16 @@ init() {
         readonly wm="$wm_name"
         readonly kern="$(uname -r | cut -f1 -d '-')"
         readonly shell=$(basename $SHELL)
-        readonly res="$(xdpyinfo | grep 'dimensions' | grep -oE '[0-9]+x[0-9]+' | head -n 1)"
+        if command -v wlr-randr >/dev/null 2>&1 && [ -n "${WAYLAND_DISPLAY:-}" ]; then
+            res_val="$(wlr-randr 2>/dev/null | awk '/current/{for(i=1;i<=NF;i++) if($i ~ /^[0-9]+x[0-9]+$/){print $i; exit}}')"
+        fi
+        if [ -z "${res_val:-}" ] && command -v xrandr >/dev/null 2>&1; then
+            res_val="$(xrandr --current 2>/dev/null | awk '/\*/{print $1; exit}')"
+        fi
+        if [ -z "${res_val:-}" ] && command -v xdpyinfo >/dev/null 2>&1; then
+            res_val="$(xdpyinfo 2>/dev/null | awk '/dimensions/{print $2; exit}')"
+        fi
+        readonly res="${res_val:-}"
         # readonly res="$(hyprctl monitors -j | jq -r '.[] | select(.focused) | "\(.width)x\(.height)"')"
         readonly up="$(get_uptime)"
         ;;
