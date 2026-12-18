@@ -61,37 +61,43 @@ EOF
 echo "==> Installing packages via pacman..."
 sudo pacman -S --needed --noconfirm \
   fish \
-  hyprland \
-  hyprlock \
-  noctalia \
-  kitty \
-  lazygit \
-  neovim \
   starship \
   tmux \
+  neovim \
   yazi \
   fzf \
-  go \
-  clang \
+  ripgrep \
+  fd \
+  jq \
+  eza \
+  zoxide \
+  7zip \
+  imagemagick \
+  wl-clipboard \
+  cliphist \
+  kitty \
+  foot \
+  lazygit \
+  tuicr \
+  umbriel \
+  noctalia \
+  xdg-desktop-portal-umbriel \
   nwg-look \
   qt5ct \
   qt6ct \
   ttf-jetbrains-mono-nerd \
   noto-fonts-cjk \
   noto-fonts-emoji \
-  ripgrep \
-  fd \
-  imagemagick \
-  jq \
+  go \
+  rust \
+  mise \
+  uv \
+  clang \
   python \
   python-pip \
-  wl-clipboard \
   pavucontrol \
   alsa-utils \
   brightnessctl \
-  cliphist \
-  eza \
-  zoxide \
   power-profiles-daemon
 
 # yay packages
@@ -104,10 +110,9 @@ yay -S --needed --noconfirm \
   peaclock \
   pipes-rs \
   darkly \
-  grimblast-git \
   helium-browser-bin \
-  hyprqt6engine \
   sesh-bin \
+  herdr-bin \
   zen-browser-bin
 
 # performance power profile
@@ -164,6 +169,12 @@ else
   echo "  fzf-git already present, skipping"
 fi
 
+# remove stale direct-install herdr binary when the package-managed one is present
+if [ -x /usr/bin/herdr ] && [ -x "$HOME/.local/bin/herdr" ]; then
+  echo "==> Removing stale ~/.local/bin/herdr (package-managed /usr/bin/herdr is present)..."
+  rm -f "$HOME/.local/bin/herdr"
+fi
+
 # Flatpak + Flathub
 echo "==> Setting up Flatpak..."
 sudo pacman -S --needed --noconfirm flatpak gnome-software
@@ -199,10 +210,10 @@ DOTFILES_DIR="$SCRIPT_DIR"
 
 # ensure these exist as real dirs before stowing, so stow symlinks individual
 # files instead of replacing the whole directory (would redirect app runtime
-# state like noctalia's clipboard history into the repo)
-mkdir -p "$HOME/.config" "$HOME/.local" "$HOME/.local/state/noctalia"
+# state like noctalia's clipboard history or herdr session state into the repo)
+mkdir -p "$HOME/.config" "$HOME/.local" "$HOME/.local/state/noctalia" "$HOME/.config/herdr"
 
-for pkg in colors fish hyprland kitty waybar rofi dunst lazygit nvim noctalia scripts starship qs tmux yazi ui; do
+for pkg in colors fish kitty lazygit nvim noctalia scripts starship qs tmux yazi ui foot herdr; do
   if [ -d "$DOTFILES_DIR/$pkg" ]; then
     echo "  stowing $pkg..."
     stow --dir="$DOTFILES_DIR" --target="$HOME" "$pkg"
