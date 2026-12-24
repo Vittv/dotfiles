@@ -1,13 +1,13 @@
 config_version = 20
 
 [bar.default]
-center = [ "media", "wallpaper", "clock", "cat" ]
+center = [ "media", "clock" ]
 end = [
+    "bar_2",
     "bar",
     "indicator",
     "tray",
     "notifications",
-    "clipboard",
     "network",
     "bluetooth",
     "volume",
@@ -29,8 +29,17 @@ enable_scheduled_brightness = true
 [calendar]
 
 [dock]
+icon_size = 40
 layer = "overlay"
-reserve_space = false
+reserve_space = true
+show_dots = true
+
+[hot_corners]
+enabled = true
+
+    [hot_corners.top_left]
+    action = "command"
+    command = "umbriel msg overview-open"
 
 [location]
 address = "RJ, Brazil"
@@ -107,7 +116,7 @@ temperature_night = 5000
 enabled = false
 
 [plugins]
-enabled = [ "noctalia/lyrics", "dotnetrob/cat", "hy4ri/herdr" ]
+enabled = [ "dotnetrob/cat", "hy4ri/herdr", "noctalia/timer" ]
 
 [shell]
 font_family = "SF Pro Display"
@@ -144,17 +153,15 @@ color_working = "#F4BE7C"
 show_glyph = false
 type = "hy4ri/herdr:bar"
 
-[widget.cat]
-cat_color = "primary"
-cat_color_mode = "custom"
-cat_size = 30
-type = "dotnetrob/cat:cat"
+[widget.bar_2]
+enabled = false
+show_idle_on_horizontal = false
+type = "noctalia/timer:bar"
 
 [widget.clock]
 anchor = true
-font_family = "Noto Sans"
-font_weight = 500
-format = "{:%d • %I:%M %p}"
+font_family = "SF Compact Rounded"
+format = "{:%d - %-I:%M %P}"
 
 [widget.indicator]
 show_when_idle = false

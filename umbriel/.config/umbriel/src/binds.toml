@@ -10,9 +10,9 @@
 "Mod+A" = { action = "spawn zen-browser", repeat = false }
 "Mod+V" = { action = "window-toggle-floating", repeat = false }
 "Mod+F" = { action = "window-toggle-maximize", repeat = false }
-"Mod+Space" = { action = "spawn ~/.local/bin/dev.sh", repeat = false }
+# "Mod+Space" = { action = "spawn ~/.local/bin/dev.sh", repeat = false }
 "Mod+R" = { action = "spawn pkill waybar && sleep 0.1 && waybar & disown", repeat = false }
-"Mod+N" = { action = "spawn ~/.local/bin/wallswitch", repeat = false }
+"Mod+N" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
 "Alt+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 "F24" = { action = "spawn pactl set-source-mute @DEFAULT_SOURCE@ toggle && pkill -RTMIN+8 waybar", repeat = false }
 

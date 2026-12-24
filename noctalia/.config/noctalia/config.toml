@@ -121,6 +121,9 @@ custom_palette = "Vague"
 mode = "dark"
 source = "custom"
 
+[wallpaper]
+directory = "/home/vitt/Pictures/pictures/pics/wallpapers"
+
 [wallpaper.default]
 path = "/home/vitt/Pictures/pictures/pics/wallpapers/thumb-1920-787745.png"
 

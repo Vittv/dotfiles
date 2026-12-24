@@ -5,10 +5,10 @@
 [layout]
 mode = "scrolling"
 gap = 8
-extent_presets = [0.5, 1.0]
+extent_presets = [0.498, 1.0]
 
 [layout.scrolling]
-default_extent_fraction = 0.5
+default_extent_fraction = 0.498
 
 [appearance]
 border_width = 2
